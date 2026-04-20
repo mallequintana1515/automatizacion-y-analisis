@@ -1,0 +1,5 @@
+REPORTE DE PRODUCCIÓN GANADERA
+Animal: vaca
+Total producido: 26.0 litros
+Promedio diario: 8.666666666666666 litros
+Estado: Producción adecuada
